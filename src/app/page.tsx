@@ -112,12 +112,15 @@ export default function Home() {
   const queue = useRef(Promise.resolve());
   useEffect(() => {
     fetch("/api/tree")
-      .then((r) => r.json())
-      .then((data) => {
-        setTasks(data.tasks);
-        setColors(data.colors);
-        load(true);
-      })
+  .then((r) => {
+    if (!r.ok) throw new Error("Не удалось загрузить дерево");
+    return r.json() as Promise<{ tasks: Task[]; colors: string[] }>;
+  })
+  .then((data) => {
+    setTasks(data.tasks);
+    setColors(data.colors);
+    load(true);
+  })
       .catch(() => fail("Не удалось загрузить дерево. Обновите страницу."));
   }, []);
   function save(next: Task[], palette = colors) {
