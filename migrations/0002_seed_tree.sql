@@ -1,0 +1,5 @@
+INSERT OR IGNORE INTO tree_data (id, data)
+VALUES (
+  'shared',
+  '{"tasks":[{"title":"Купить билеты","id":"t0","parent":"","status":1,"cat":4},{"title":"Тренировка","id":"t1","parent":"","status":0,"cat":3},{"title":"Собрать референсы","id":"t2","parent":"","status":0,"cat":2},{"title":"Обновить портфолио","id":"t3","parent":"","status":3,"cat":0},{"title":"Запустить проект","id":"t4","parent":"","status":2,"cat":0},{"title":"Изучить TypeScript","id":"t5","parent":"","status":1,"cat":0},{"title":"Дизайн лендинга","id":"t6","parent":"","status":0,"cat":2},{"title":"Прочитать книгу","id":"t7","parent":"","status":0,"cat":3},{"title":"Новая идея","id":"t8","parent":"","status":3,"cat":2},{"title":"План на неделю","id":"t9","parent":"","status":1,"cat":3},{"id":"534111a0-1c08-404b-9ae8-3c2aa50d820e","title":"dfgdfg","cat":2,"status":0,"parent":"t6"}],"colors":["#49b5ff","#ffc36d","#b493ff","#ff88b6","#61eca8"]}'
+);
